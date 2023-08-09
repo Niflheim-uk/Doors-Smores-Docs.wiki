@@ -30,3 +30,17 @@ You will be asked the name of your document and then asked to select the [docume
 
 You have now created your first document in Doors Smores.
 
+## Viewing content
+The <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/eye-dark.svg"><img alt="eye" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/eye-light.svg"></picture> icon (shown when the mouse hovers over any node within the document tree view) is used to view a document, or part of a document. 
+
+The node selected, and all descendent nodes are displayed in the document view if this icon is clicked. To aid in identifying nodes within the document view a tooltip is displayed and the node highlighted if the mouse hovers over the content for a node for a few seconds.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/tooltip-dark.png"><img alt="tooltip" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/tooltip-light.png"></picture></p>
+
+## Editing content
+With the document view open, click the node in the document view that you wish to edit. The edit method depends on the category of node selected.
+- Single line categories such as headings are updated using an Input Box.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Inputbox-dark.png"><img alt="Inputbox" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Inputbox-light.png"></picture></p>
+- Categories that load external files, such as images, trigger the Open File dialog. 
+- Categories with multi-line content fields such as 'Text', 'Translation rationale' and 'Expected results' are updated via text boxes within the document view.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Editbox-dark.png"><img alt="Editbox" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Editbox-light.png"></picture></p>
