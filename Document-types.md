@@ -1,7 +1,7 @@
 The following primary documents types (and their relationships) are supported by Doors Stores
 
 ```mermaid
-graph LR;
+graph TD;
     URS[User Requirement Specification]-->ATP[User Acceptance Test Protocol];
     SRS[Software Requirement Specification]-->STP[Software System Test Protocol];
     ADS[Architecture Design Specification]-->ITP[Software Integration Test Protocol];
