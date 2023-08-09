@@ -42,5 +42,6 @@ With the document view open, click the node in the document view that you wish t
 - Single line categories such as headings are updated using an Input Box.
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Inputbox-dark.png"><img alt="Inputbox" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Inputbox-light.png"></picture></p>
 - Categories that load external files, such as images, trigger the Open File dialog. \
+
 - Categories with multi-line content fields such as 'Text', 'Translation rationale' and 'Expected results' are updated via text boxes within the document view.
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Editbox-dark.png"><img alt="Editbox" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Editbox-light.png"></picture></p>
