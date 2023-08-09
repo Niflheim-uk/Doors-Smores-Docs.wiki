@@ -1,6 +1,6 @@
 ## New project creation
 
-1. Following initial installation, if you switch to the Doors-Smores view (![flame-light](https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/243317f545c1e05f0e74a00edd87b428a65d2053/media/flame-light.svg#gh-dark-mode-only)![flame-dark](https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/243317f545c1e05f0e74a00edd87b428a65d2053/media/flame-dark.svg#gh-light-mode-only)) you will be presented with the following welcome screen: 
+1. Following initial installation, if you switch to the Doors-Smores view (<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/243317f545c1e05f0e74a00edd87b428a65d2053/media/flame-light.svg"><img alt="flame" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/243317f545c1e05f0e74a00edd87b428a65d2053/media/flame-dark.svg"></picture>) you will be presented with the following welcome screen: 
 <p align="center"><img src="https://github.com/Niflheim-uk/Doors-Smores-Docs/blob/main/media/No%20recent%20projects.png?raw=true" width="300px"/></p>
 
 2. Select 'Start New Project' (also available via this icon <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M14.5 2H7.71l-.85-.85L6.51 1h-5l-.5.5v11l.5.5H7v-1H1.99V6h4.49l.35-.15.86-.86H14v1.5l-.001.51h1.011V2.5L14.5 2zm-.51 2h-6.5l-.35.15-.86.86H2v-3h4.29l.85.85.36.15H14l-.01.99zM13 16h-1v-3H9v-1h3V9h1v3h3v1h-3v3z"/></svg>)
