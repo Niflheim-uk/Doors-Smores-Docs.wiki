@@ -41,7 +41,17 @@ The node selected, and all descendent nodes are displayed in the document view i
 With the document view open, click the node in the document view that you wish to edit. The edit method depends on the category of node selected.
 - Single line categories such as headings are updated using an Input Box.
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Inputbox-dark.png"><img alt="Inputbox" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Inputbox-light.png"></picture></p>
-- Categories that load external files, such as images, trigger the Open File dialog. \
+
+- Categories that load external files, such as images, trigger the Open File dialog. 
 
 - Categories with multi-line content fields such as 'Text', 'Translation rationale' and 'Expected results' are updated via text boxes within the document view.
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Editbox-dark.png"><img alt="Editbox" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/Editbox-light.png"></picture></p>
+
+## Tracing content
+Tracing is added via the (<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/link-dark.svg"><img alt="link" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/link-light.svg"></picture>) icon on an individual node within the Document Tree view. This opens the Trace view for the selected item, and is not shown on items that are not traceable, such as headings and comments.
+
+With the Trace View open, select 'Add Trace' to add a new trace to the selected item. This will present a selection of appropriate documents within the project which may contain a suitable trace target. Should no such documents exist, a message will be displayed to indicate this fact.
+
+Once the target document is selected, the selection switches to suitable trace targets within the selected document. Should no suitable targets exist, a message will be displayed to indicate this fact.
+
+With the trace target selected, the target item and the viewed item are both updated with the trace to the other item. The category of trace is determined by the types of items linked and their respective documents.
