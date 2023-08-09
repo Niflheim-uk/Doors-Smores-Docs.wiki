@@ -1,9 +1,9 @@
 ## New project creation
 
-1. Following initial installation, if you switch to the Doors-Smores view (<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/243317f545c1e05f0e74a00edd87b428a65d2053/media/flame-light.svg"><img alt="flame" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/243317f545c1e05f0e74a00edd87b428a65d2053/media/flame-dark.svg"></picture>) you will be presented with the following welcome screen: 
+1. Following initial installation, if you switch to the Doors-Smores view (<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/flame-dark.svg"><img alt="flame" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/flame-light.svg"></picture>) you will be presented with the following welcome screen: 
 <p align="center"><img src="https://github.com/Niflheim-uk/Doors-Smores-Docs/blob/main/media/No%20recent%20projects.png?raw=true" width="300px"/></p>
 
-2. Select 'Start New Project' (also available via this icon <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M14.5 2H7.71l-.85-.85L6.51 1h-5l-.5.5v11l.5.5H7v-1H1.99V6h4.49l.35-.15.86-.86H14v1.5l-.001.51h1.011V2.5L14.5 2zm-.51 2h-6.5l-.35.15-.86.86H2v-3h4.29l.85.85.36.15H14l-.01.99zM13 16h-1v-3H9v-1h3V9h1v3h3v1h-3v3z"/></svg>)
+2. Select 'Start New Project' (also available via this icon <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/new-folder-dark.svg"><img alt="new-folder" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/new-folder-light.svg"></picture>)
 3. Use the dialog that appears to navigate to the folder in which you want the new project folder to be created and click 'Select project location' 
 4. Enter the project name. This name will be used as the name of a sub-directory within the selected location and will be the Project Name reference on generated documentation.
 5. Depending on the project location you will now be asked one of two questions:
@@ -21,7 +21,7 @@ With a project created an open, you may now create your first document.
 If no document is open, the Smores Document Tree will present a large button for new document creation. 
 <p align="center"><img src="https://github.com/Niflheim-uk/Doors-Smores-Docs/blob/main/media/New%20Document.png?raw=true" width="300px"/></p>
 
-Alternatively, the following icon may be used to trigger the New Document creation process <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.5 1.1l3.4 3.5.1.4v2h-1V6H8V2H3v11h4v1H2.5l-.5-.5v-12l.5-.5h6.7l.3.1zM9 2v3h2.9L9 2zm4 14h-1v-3H9v-1h3V9h1v3h3v1h-3v3z"/></svg>
+Alternatively, the following icon may be used to trigger the New Document creation process <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/new-file-dark.svg"><img alt="new-file" src="https://raw.githubusercontent.com/Niflheim-uk/Doors-Smores-Docs/main/media/new-file-light.svg"></picture>
 
 You will be asked the name of your document and then asked to select the [document type](https://github.com/Niflheim-uk/Doors-Smores-Docs/wiki/Document-types). 
 
